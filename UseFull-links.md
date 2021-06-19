@@ -1,0 +1,1 @@
+https://www.digitalocean.com/community/tutorials/7-ways-to-implement-conditional-rendering-in-react-applications
