@@ -14,3 +14,6 @@ Declarative programming is a programming paradigm … that expresses the logic o
 Imperative programming is a programming paradigm that uses statements that change a program’s state.
 
 `Instead of returning functions that render a component, prefer to return functions that return the necessary information to render a component. In the first we are instructing what to do(render precisely this thing), while in the second we’re just returning some information (use this information to do something).`
+
+# Functional and Class Components :
+Main difference between functional and class components is in the syntax. In functional components props are passed as arguments to component name. While, in class components, props are passed as arguments to constructor.
