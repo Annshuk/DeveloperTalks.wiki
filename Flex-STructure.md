@@ -1,5 +1,7 @@
 Thanks 
-https://www.kizu.ru/flex-baseline/#another-way
+-> https://www.kizu.ru/flex-baseline/#another-way
+
+
 
 The best solution for inline blocks were, well, inline-blocks. I used to like them because you could solve a lot of tasks with them. But they’re not ideal. They’re not capable of doing baseline vertical aligning right. And the problems come straight from the specs, just read the last two paragraphs to see the problems:
 
