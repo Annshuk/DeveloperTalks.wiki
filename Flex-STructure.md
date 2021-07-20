@@ -1,3 +1,6 @@
+Thanks 
+https://www.kizu.ru/flex-baseline/#another-way
+
 The best solution for inline blocks were, well, inline-blocks. I used to like them because you could solve a lot of tasks with them. But they’re not ideal. They’re not capable of doing baseline vertical aligning right. And the problems come straight from the specs, just read the last two paragraphs to see the problems:
 
 “The baseline of an inline-block is the baseline of its last line box in the normal flow.”
@@ -103,28 +106,28 @@ I'm just another inline-flex block with a lot of content and overflow: auto.
 
 The resulting code for this example would be:
 
-.flex {
-    display: -ms-inline-flexbox;
-    display: -webkit-inline-flex;
-    display: inline-flex;
+`.flex {`
+    `display: -ms-inline-flexbox;`
+    `display: -webkit-inline-flex;`
+    `display: inline-flex;`
 
-    /* Fixing Opera issue */
-    flex-direction: column;
+    `/* Fixing Opera issue */`
+    `flex-direction: column;`
 
-    vertical-align: baseline;
-    }
+    `vertical-align: baseline;`
+    `}`
 
-.flex-content {
-    padding: 0 10px 10px;
-    border: 1px solid lime;
+`.flex-content {`
+    `padding: 0 10px 10px;`
+    `border: 1px solid lime;`
 
-    /* Fixing IE issue */
-    -ms-flex-negative: 1;
-    }
+    `/* Fixing IE issue */`
+    `-ms-flex-negative: 1;`
+    `}`
 
-/* Fixing Fx issue */
-.flex-content:before {
-    content: "";
-    display: block;
-    padding-top: 10px;
-    }
+`/* Fixing Fx issue */`
+`.flex-content:before {`
+    `content: "";`
+    `display: block;`
+    `padding-top: 10px;`
+    `}`
