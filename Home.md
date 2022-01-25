@@ -6,7 +6,3 @@ source: [rel='noopener'](https://love2dev.com/blog/rel-noopener/)
 
 ### Replace useRef with useState + createRef
 `useRef(null) is basically useState(React.createRef())[0].`
-
----
-### Different kind of loading modules
-https://dev.to/iggredible/what-the-heck-are-cjs-amd-umd-and-esm-ikm
